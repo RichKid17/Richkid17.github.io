@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Demo Page</title>
+  <style>
+    :root {
+      --main-blue: #08f523;
+      --accent-green: #2ecc71;
+      --light-gray: #f4f4f4;
+      --dark-gray: #333;
+      --shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--light-gray);
+      color: var(--dark-gray);
+    }
+
+    nav {
+      background: var(--main-blue);
+      padding: 10px;
+      position: sticky;
+      top: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: space-around;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 4px;
+    }
+
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 15px;
+      animation: fadeIn 1s ease-in;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 1rem;
+      width: 250px;
+      box-shadow: var(--shadow);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(82, 70, 160, 0.2);
+    }
+
+    @media (max-width: 700px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+      .card {
+        width: 90%;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h1>CSS in Action</h1>
+    <p>This demo shows Flexbox, hover effects, a sticky nav bar, and responsive design.</p>
+
+    <div class="card-container">
+      <div class="card">
+        <h3>Card 1</h3>
+        <p>Uses Flexbox for layout.</p>
+      </div>
+      <div class="card">
+        <h3>Card 2</h3>
+        <p>Hover to see the effect.</p>
+      </div>
+      <div class="card">
+        <h3>Card 3</h3>
+        <p>Resizes on mobile view.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

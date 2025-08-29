@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap 5 Demonstration</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://placehold.co/1200x600') no-repeat center center/cover;
+            height: 50vh;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- DEMONSTRATION: It shows Responsive Navbar with Toggler -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-code-slash"></i> DevPortfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- DEMONSTRATION: It shows Jumbotron-like Hero Section -->
+    <section class="hero-section d-flex justify-content-center align-items-center">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">Build Fast, Responsive Sites</h1>
+            <p class="lead">Leveraging the Bootstrap 5 framework for modern web development.</p>
+            <a href="#features" class="btn btn-primary btn-lg mt-3">Explore Features</a>
+        </div>
+    </section>
+
+    <!-- DEMONSTRATION: Shows Complex Grid System & Cards -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Key Features Demonstrated</h2>
+            <div class="row g-4"> <!-- 'g-4' It adds gutter spacing between columns -->
+                
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm"> <!-- Here 'h-100' makes cards equal height, and 'shadow-sm' adds a subtle shadow -->
+                        <div class="card-body">
+                            <h3 class="card-title"><i class="bi bi-grid-3x3-gap"></i> Responsive Grid</h3>
+                            <p class="card-text">This section uses the <code>.col-12 .col-md-6 .col-lg-4</code> classes. On mobile, it's full width, on medium screens 2 columns, and on large screens 3 columns.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="card-title"><i class="bi bi-toggle-on"></i> Interactive Components</h3>
+                            <p class="card-text">The navbar toggler is a Bootstrap JavaScript component. Click it on mobile view to see the menu collapse and expand.</p>
+                            <button class="btn btn-outline-primary" data-bs-toggle="tooltip" title="I'm a Bootstrap tooltip!">Hover for Tooltip</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="card-title"><i class="bi bi-ui-checks"></i> Utility Classes</h3>
+                            <p class="card-text">Bootstrap's extensive utility classes for quick styling. This card uses classes for padding, margin, shadow, and border.</p>
+                            <span class="badge bg-success me-2">Success</span>
+                            <span class="badge bg-warning text-dark">Warning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEMONSTRATION: Forms & Alerts -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <h2 class="text-center mb-4">Contact Form Example</h2>
+                    
+                    <div class="alert alert-info alert-dismissible fade show" role="alert">
+                        <strong>Notice:</strong> This is a demonstration form only. Data is not submitted.
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+
+                    <form>
+                        <div class="mb-3">
+                            <label for="emailInput" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="emailInput" placeholder="name@example.com" required>
+                            <div class="form-text">We'll never share your email.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="messageTextarea" class="form-label">Your Message</label>
+                            <textarea class="form-control" id="messageTextarea" rows="3" required></textarea>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck">
+                            <label class="form-check-label" for="exampleCheck">Subscribe to newsletter</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                        <button type="reset" class="btn btn-outline-secondary ms-2">Reset</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-light text-center py-4 mt-5">
+        <div class="container">
+            <p>Made with <i class="bi bi-heart-fill text-danger"></i> and Hardwork</p>
+            <p>University of Sunderland - CET138 Assignment 1</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Here, I initialize the Bootstrap's JavaScript components
+        // This enables components like tooltips and the alert dismiss button
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl)
+        })
+    </script>
+</body>
+</html>
